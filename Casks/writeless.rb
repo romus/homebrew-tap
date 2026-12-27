@@ -1,6 +1,6 @@
 cask "writeless" do
-  version "2.1.1"
-  sha256 "5cd8b6ede66e41de064a710f3de4e1aa637ad4ddb6caabcebbde11f0eb0ce3be"
+  version "2.2.0"
+  sha256 "16dc0cda9e9c46a182d6085583df18e625690c4332cbbaf1cedf4c98e561df63"
 
   url "https://github.com/romus/writeless-macos/releases/download/v#{version}/Writeless-#{version}.zip"
   name "Write Less"
